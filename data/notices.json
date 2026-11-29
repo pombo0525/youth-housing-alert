@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-11-29T18:58+09:00",
+ "updatedAt": "2026-11-30T00:53+09:00",
  "sources": {
   "LH": {
-   "ok": false,
-   "error": "API가 알 수 없는 형식으로 답했어요: \r\n\r\n\r\n",
-   "checkedAt": "2026-11-29T18:58+09:00",
-   "lastOkAt": "2026-11-29T13:02+09:00"
+   "ok": true,
+   "count": 72,
+   "checkedAt": "2026-11-30T00:53+09:00",
+   "lastOkAt": "2026-11-30T00:53+09:00"
   },
   "마이홈": {
    "ok": true,
    "count": 100,
-   "checkedAt": "2026-11-29T18:58+09:00",
-   "lastOkAt": "2026-11-29T18:58+09:00"
+   "checkedAt": "2026-11-30T00:53+09:00",
+   "lastOkAt": "2026-11-30T00:53+09:00"
   },
   "청년안심주택": {
    "ok": true,
    "count": 16,
-   "checkedAt": "2026-11-29T18:58+09:00",
-   "lastOkAt": "2026-11-29T18:58+09:00",
+   "checkedAt": "2026-11-30T00:53+09:00",
+   "lastOkAt": "2026-11-30T00:53+09:00",
    "periodFound": 14,
    "periodMissed": [
     {
@@ -65,14 +65,14 @@
   "SH": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-11-29T18:58+09:00",
-   "lastOkAt": "2026-11-29T18:58+09:00"
+   "checkedAt": "2026-11-30T00:53+09:00",
+   "lastOkAt": "2026-11-30T00:53+09:00"
   },
   "GH": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-11-29T18:58+09:00",
-   "lastOkAt": "2026-11-29T18:58+09:00"
+   "checkedAt": "2026-11-30T00:53+09:00",
+   "lastOkAt": "2026-11-30T00:53+09:00"
   }
  },
  "count": 22,
@@ -133,7 +133,7 @@
    "winnerDate": "2027-03-26",
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21598&houseSn=4",
-   "agencyUrl": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21598&houseSn=4",
+   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021131&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "regionText": "서울특별시 송파구, 강동구, 강남구",
    "lhType": "행복주택",
    "youth": true
@@ -175,7 +175,7 @@
    "winnerDate": "2026-12-04",
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21624&houseSn=1",
-   "agencyUrl": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21624&houseSn=1",
+   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021149&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "regionText": "경기도 수원시 권선구",
    "lhType": "행복주택",
    "youth": true
@@ -198,7 +198,7 @@
    "winnerDate": "2026-12-22",
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21623&houseSn=1",
-   "agencyUrl": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21623&houseSn=1",
+   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021146&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "regionText": "경기도 수원시 권선구, 수원시 팔달구",
    "lhType": "행복주택",
    "youth": true
