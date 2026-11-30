@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-11-30T13:25+09:00",
+ "updatedAt": "2026-11-30T19:30+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 75,
-   "checkedAt": "2026-11-30T13:25+09:00",
-   "lastOkAt": "2026-11-30T13:25+09:00"
+   "count": 74,
+   "checkedAt": "2026-11-30T19:30+09:00",
+   "lastOkAt": "2026-11-30T19:30+09:00"
   },
   "마이홈": {
    "ok": true,
-   "count": 100,
-   "checkedAt": "2026-11-30T13:25+09:00",
-   "lastOkAt": "2026-11-30T13:25+09:00"
+   "count": 104,
+   "checkedAt": "2026-11-30T19:30+09:00",
+   "lastOkAt": "2026-11-30T19:30+09:00"
   },
   "청년안심주택": {
    "ok": true,
    "count": 16,
-   "checkedAt": "2026-11-30T13:25+09:00",
-   "lastOkAt": "2026-11-30T13:25+09:00",
+   "checkedAt": "2026-11-30T19:30+09:00",
+   "lastOkAt": "2026-11-30T19:30+09:00",
    "periodFound": 14,
    "periodMissed": [
     {
@@ -65,17 +65,17 @@
   "SH": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-11-30T13:25+09:00",
-   "lastOkAt": "2026-11-30T13:25+09:00"
+   "checkedAt": "2026-11-30T19:30+09:00",
+   "lastOkAt": "2026-11-30T19:30+09:00"
   },
   "GH": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-11-30T13:25+09:00",
-   "lastOkAt": "2026-11-30T13:25+09:00"
+   "checkedAt": "2026-11-30T19:30+09:00",
+   "lastOkAt": "2026-11-30T19:30+09:00"
   }
  },
- "count": 22,
+ "count": 23,
  "notices": [
   {
    "id": "youthhome-6883",
@@ -278,6 +278,29 @@
    "youth": true
   },
   {
+   "id": "myhome-21628",
+   "panId": "2015122300021145",
+   "title": "서울가좌,휘경 행복주택 예비입주자 모집공고(2026.11.30)",
+   "source": "LH·마이홈",
+   "agency": "LH",
+   "type": "행복주택",
+   "category": "행복주택",
+   "houseType": "아파트",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-11-30",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "winnerDate": "2027-03-31",
+   "status": "공고중",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21628&houseSn=1",
+   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "regionText": "서울특별시 마포구, 동대문구",
+   "lhType": "행복주택",
+   "youth": true
+  },
+  {
    "id": "myhome-19631",
    "panId": "2015122300019376",
    "title": "2026년 청년 전세임대 1순위 입주자 수시모집",
@@ -287,10 +310,6 @@
    "category": "전세임대",
    "houseType": "아파트",
    "sido": [
-    "전북",
-    "경북",
-    "울산",
-    "경남",
     "세종",
     "전남",
     "광주",
@@ -300,10 +319,14 @@
     "인천",
     "제주",
     "충남",
-    "서울",
-    "강원",
     "대전",
-    "부산"
+    "부산",
+    "강원",
+    "전북",
+    "경북",
+    "울산",
+    "경남",
+    "서울"
    ],
    "noticeDate": "2026-02-24",
    "start": "2026-02-24",
@@ -312,7 +335,7 @@
    "status": "일반공고",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19631",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019376&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-   "regionText": "전북특별자치도 / 경상북도 / 울산광역시 / 경상남도 / 세종특별자치시 / 전남광주통합특별시 / 대구광역시 / 충청북도 / 경기도 / 인천광역시 / 제주특별자치도 / 충청남도 / 서울특별시 / 강원특별자치도 / 대전광역시 / 부산광역시",
+   "regionText": "세종특별자치시 / 전남광주통합특별시 / 대구광역시 / 충청북도 / 경기도 / 인천광역시 / 제주특별자치도 / 충청남도 / 대전광역시 / 부산광역시 / 강원특별자치도 / 전북특별자치도 / 경상북도 / 울산광역시 / 경상남도 / 서울특별시",
    "youth": true
   },
   {
