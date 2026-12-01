@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-01T07:05+09:00",
+ "updatedAt": "2026-12-01T14:10+09:00",
  "sources": {
   "LH": {
    "ok": true,
    "count": 74,
-   "checkedAt": "2026-12-01T07:05+09:00",
-   "lastOkAt": "2026-12-01T07:05+09:00"
+   "checkedAt": "2026-12-01T14:10+09:00",
+   "lastOkAt": "2026-12-01T14:10+09:00"
   },
   "마이홈": {
    "ok": true,
-   "count": 100,
-   "checkedAt": "2026-12-01T07:05+09:00",
-   "lastOkAt": "2026-12-01T07:05+09:00"
+   "count": 101,
+   "checkedAt": "2026-12-01T14:10+09:00",
+   "lastOkAt": "2026-12-01T14:10+09:00"
   },
   "청년안심주택": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-01T07:05+09:00",
-   "lastOkAt": "2026-12-01T07:05+09:00",
+   "checkedAt": "2026-12-01T14:10+09:00",
+   "lastOkAt": "2026-12-01T14:10+09:00",
    "periodFound": 13,
    "periodMissed": [
     {
@@ -65,17 +65,17 @@
   "SH": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-01T07:05+09:00",
-   "lastOkAt": "2026-12-01T07:05+09:00"
+   "checkedAt": "2026-12-01T14:10+09:00",
+   "lastOkAt": "2026-12-01T14:10+09:00"
   },
   "GH": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-01T07:05+09:00",
-   "lastOkAt": "2026-12-01T07:05+09:00"
+   "checkedAt": "2026-12-01T14:10+09:00",
+   "lastOkAt": "2026-12-01T14:10+09:00"
   }
  },
- "count": 17,
+ "count": 18,
  "notices": [
   {
    "id": "youthhome-6887",
@@ -293,10 +293,9 @@
    "sido": [
     "경남",
     "울산",
-    "경북",
+    "서울",
     "전북",
     "세종",
-    "서울",
     "전남",
     "광주",
     "대구",
@@ -307,7 +306,8 @@
     "충남",
     "대전",
     "부산",
-    "강원"
+    "강원",
+    "경북"
    ],
    "noticeDate": "2026-02-24",
    "start": "2026-02-24",
@@ -316,7 +316,29 @@
    "status": "일반공고",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19631",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019376&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-   "regionText": "경상남도 / 울산광역시 / 경상북도 / 전북특별자치도 / 세종특별자치시 / 서울특별시 / 전남광주통합특별시 / 대구광역시 / 충청북도 / 경기도 / 인천광역시 / 제주특별자치도 / 충청남도 / 대전광역시 / 부산광역시 / 강원특별자치도",
+   "regionText": "경상남도 / 울산광역시 / 서울특별시 / 전북특별자치도 / 세종특별자치시 / 전남광주통합특별시 / 대구광역시 / 충청북도 / 경기도 / 인천광역시 / 제주특별자치도 / 충청남도 / 대전광역시 / 부산광역시 / 강원특별자치도 / 경상북도",
+   "youth": true
+  },
+  {
+   "id": "myhome-21629",
+   "panId": null,
+   "title": "안양시 청년임대주택(행복주택) 예비입주자(우선공급) 모집공고(삼신6차,비산초교)",
+   "source": "마이홈",
+   "agency": "안양도시공사",
+   "type": "행복주택",
+   "category": "행복주택",
+   "houseType": "아파트",
+   "sido": [
+    "경기"
+   ],
+   "noticeDate": "2026-11-30",
+   "start": "2026-11-30",
+   "end": "2027-03-31",
+   "winnerDate": "2027-03-31",
+   "status": "일반공고",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21629&houseSn=1",
+   "agencyUrl": "https://auchome.auc.or.kr",
+   "regionText": "경기도 안양시 동안구",
    "youth": true
   },
   {
