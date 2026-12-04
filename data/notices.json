@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-04T19:16+09:00",
+ "updatedAt": "2026-12-05T01:11+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 35,
-   "checkedAt": "2026-12-04T19:16+09:00",
-   "lastOkAt": "2026-12-04T19:16+09:00"
+   "count": 34,
+   "checkedAt": "2026-12-05T01:11+09:00",
+   "lastOkAt": "2026-12-05T01:11+09:00"
   },
   "마이홈": {
    "ok": true,
-   "count": 64,
-   "checkedAt": "2026-12-04T19:16+09:00",
-   "lastOkAt": "2026-12-04T19:16+09:00"
+   "count": 58,
+   "checkedAt": "2026-12-05T01:11+09:00",
+   "lastOkAt": "2026-12-05T01:11+09:00"
   },
   "청년안심주택": {
    "ok": true,
    "count": 17,
-   "checkedAt": "2026-12-04T19:16+09:00",
-   "lastOkAt": "2026-12-04T19:16+09:00",
+   "checkedAt": "2026-12-05T01:11+09:00",
+   "lastOkAt": "2026-12-05T01:11+09:00",
    "periodFound": 16,
    "periodMissed": [
     {
@@ -65,40 +65,18 @@
   "SH": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-04T19:16+09:00",
-   "lastOkAt": "2026-12-04T19:16+09:00"
+   "checkedAt": "2026-12-05T01:11+09:00",
+   "lastOkAt": "2026-12-05T01:11+09:00"
   },
   "GH": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-04T19:16+09:00",
-   "lastOkAt": "2026-12-04T19:16+09:00"
+   "checkedAt": "2026-12-05T01:11+09:00",
+   "lastOkAt": "2026-12-05T01:11+09:00"
   }
  },
- "count": 26,
+ "count": 25,
  "notices": [
-  {
-   "id": "myhome-21623",
-   "panId": "2015122300021146",
-   "title": "수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집(2026.11.23)",
-   "source": "마이홈",
-   "agency": "LH",
-   "type": "행복주택",
-   "category": "행복주택",
-   "houseType": "아파트",
-   "sido": [
-    "경기"
-   ],
-   "noticeDate": "2026-11-23",
-   "start": "2026-12-03",
-   "end": "2026-12-04",
-   "winnerDate": "2026-12-22",
-   "status": "정정공고",
-   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21623&houseSn=1",
-   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021146&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "regionText": "경기도 수원시 권선구, 수원시 팔달구",
-   "youth": true
-  },
   {
    "id": "youthhome-6833",
    "title": "[민간임대] 돌곶이역 화랑어반트리움 최초모집공고",
@@ -367,7 +345,7 @@
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21636",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "regionText": "서울특별시 강서구, 광진구, 영등포구, 동대문구, 종로구, 은평구, 서대문구, 강남구, 송파구",
+   "regionText": "서울특별시 송파구, 영등포구, 강서구, 강남구, 광진구, 서대문구, 종로구, 은평구, 동대문구",
    "lhType": "매입임대",
    "youth": true
   },
@@ -390,7 +368,7 @@
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21637",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "regionText": "서울특별시 종로구, 서대문구, 강북구, 성동구, 강남구, 금천구, 서초구, 영등포구, 중랑구, 동작구, 송파구, 마포구, 중구, 강동구, 광진구, 성북구, 노원구, 용산구, 동대문구, 관악구",
+   "regionText": "서울특별시 용산구, 노원구, 동대문구, 관악구, 동작구, 금천구, 강남구, 중랑구, 영등포구, 서초구, 성북구, 성동구, 강북구, 종로구, 서대문구, 송파구, 강동구, 중구, 마포구, 광진구",
    "lhType": "매입임대",
    "youth": true
   },
@@ -404,23 +382,23 @@
    "category": "전세임대",
    "houseType": "아파트",
    "sido": [
-    "경기",
-    "충북",
-    "대구",
     "전남",
     "광주",
+    "대구",
+    "충북",
+    "경기",
+    "인천",
+    "제주",
+    "충남",
+    "대전",
+    "부산",
     "세종",
     "전북",
     "경북",
     "울산",
     "경남",
-    "인천",
-    "서울",
     "강원",
-    "부산",
-    "대전",
-    "충남",
-    "제주"
+    "서울"
    ],
    "noticeDate": "2026-02-24",
    "start": "2026-02-24",
@@ -429,7 +407,7 @@
    "status": "일반공고",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19631",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019376&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-   "regionText": "경기도 / 충청북도 / 대구광역시 / 전남광주통합특별시 / 세종특별자치시 / 전북특별자치도 / 경상북도 / 울산광역시 / 경상남도 / 인천광역시 / 서울특별시 / 강원특별자치도 / 부산광역시 / 대전광역시 / 충청남도 / 제주특별자치도",
+   "regionText": "전남광주통합특별시 / 대구광역시 / 충청북도 / 경기도 / 인천광역시 / 제주특별자치도 / 충청남도 / 대전광역시 / 부산광역시 / 세종특별자치시 / 전북특별자치도 / 경상북도 / 울산광역시 / 경상남도 / 강원특별자치도 / 서울특별시",
    "youth": true
   },
   {
