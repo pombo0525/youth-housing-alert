@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-07T06:55+09:00",
+ "updatedAt": "2026-12-07T13:23+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 34,
-   "checkedAt": "2026-12-07T06:55+09:00",
-   "lastOkAt": "2026-12-07T06:55+09:00"
+   "count": 35,
+   "checkedAt": "2026-12-07T13:23+09:00",
+   "lastOkAt": "2026-12-07T13:23+09:00"
   },
   "마이홈": {
    "ok": true,
    "count": 58,
-   "checkedAt": "2026-12-07T06:55+09:00",
-   "lastOkAt": "2026-12-07T06:55+09:00"
+   "checkedAt": "2026-12-07T13:23+09:00",
+   "lastOkAt": "2026-12-07T13:23+09:00"
   },
   "청년안심주택": {
    "ok": true,
    "count": 17,
-   "checkedAt": "2026-12-07T06:55+09:00",
-   "lastOkAt": "2026-12-07T06:55+09:00",
+   "checkedAt": "2026-12-07T13:23+09:00",
+   "lastOkAt": "2026-12-07T13:23+09:00",
    "periodFound": 16,
    "periodMissed": [
     {
@@ -65,17 +65,17 @@
   "SH": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-07T06:55+09:00",
-   "lastOkAt": "2026-12-07T06:55+09:00"
+   "checkedAt": "2026-12-07T13:23+09:00",
+   "lastOkAt": "2026-12-07T13:23+09:00"
   },
   "GH": {
    "ok": false,
    "error": "GH 공고 목록을 읽지 못했어요",
-   "checkedAt": "2026-12-07T06:55+09:00",
+   "checkedAt": "2026-12-07T13:23+09:00",
    "lastOkAt": "2026-12-07T00:54+09:00"
   }
  },
- "count": 25,
+ "count": 26,
  "notices": [
   {
    "id": "youthhome-6833",
@@ -370,6 +370,26 @@
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "regionText": "서울특별시 용산구, 노원구, 동대문구, 관악구, 동작구, 금천구, 강남구, 중랑구, 영등포구, 서초구, 성북구, 성동구, 강북구, 종로구, 서대문구, 송파구, 강동구, 중구, 마포구, 광진구",
    "lhType": "매입임대",
+   "youth": true
+  },
+  {
+   "id": "lh-2015122300021172",
+   "panId": "2015122300021172",
+   "title": "20261207_부천시 행복주택 예비입주자 모집공고",
+   "source": "LH",
+   "agency": "LH",
+   "type": "행복주택",
+   "lhType": "행복주택",
+   "category": "행복주택",
+   "regionText": "경기도",
+   "sido": [
+    "경기"
+   ],
+   "noticeDate": "2026-12-07",
+   "start": null,
+   "end": "2026-12-23",
+   "status": "공고중",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "youth": true
   },
   {
