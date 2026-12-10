@@ -1,36 +1,36 @@
 {
- "updatedAt": "2026-12-09T19:56+09:00",
+ "updatedAt": "2026-12-10T14:41+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 31,
-   "checkedAt": "2026-12-09T19:56+09:00",
-   "lastOkAt": "2026-12-09T19:56+09:00"
+   "count": 34,
+   "checkedAt": "2026-12-10T14:41+09:00",
+   "lastOkAt": "2026-12-10T14:41+09:00"
   },
   "마이홈": {
    "ok": true,
-   "count": 64,
-   "checkedAt": "2026-12-09T19:56+09:00",
-   "lastOkAt": "2026-12-09T19:56+09:00"
+   "count": 60,
+   "checkedAt": "2026-12-10T14:41+09:00",
+   "lastOkAt": "2026-12-10T14:41+09:00"
   },
   "청년안심주택": {
    "ok": true,
-   "count": 10,
-   "checkedAt": "2026-12-09T19:56+09:00",
-   "lastOkAt": "2026-12-09T19:56+09:00",
+   "count": 7,
+   "checkedAt": "2026-12-10T14:41+09:00",
+   "lastOkAt": "2026-12-10T14:41+09:00",
    "periodFound": 16,
    "periodMissed": [
     {
      "id": 6926,
-     "near": "청약신청일 2026-12-07 카테고리 성북구 첨부파일 민간_261202_종암경찰서역_라온프라이빗종암_청년안심주택 추가모집공고문.pdf 종암경찰서역 라온프라이빗 종암 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인"
+     "near": "청약신청일 2026-12-07 카테고리 성북구 첨부파일 민간_261203_종암경찰서역_라온프라이빗종암_청년안심주택 추가모집공고문.pdf 종암경찰서역 라온프라이빗 종암 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인"
     },
     {
      "id": 6925,
-     "near": "청약신청일 2026-12-07 카테고리 강남구 첨부파일 민간_261202_양재역_도곡더써밋타워_청년안심주택 추가모집공고문.pdf 양재역 도곡 더써밋타워 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인하시기 바랍니다"
+     "near": "청약신청일 2026-12-07 카테고리 강남구 첨부파일 민간_261203_양재역_도곡더써밋타워_청년안심주택 추가모집공고문.pdf 양재역 도곡 더써밋타워 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인하시기 바랍니다"
     },
     {
      "id": 6920,
-     "near": "청약신청일 2026-12-07 카테고리 동작구 첨부파일 민간_261202_신대방삼거리역_골드타워_청년안심주택 추가모집공고문.pdf 신대방삼거리역 골드타워 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인하시기 바랍니"
+     "near": "청약신청일 2026-12-07 카테고리 동작구 첨부파일 민간_261203_신대방삼거리역_골드타워_청년안심주택 추가모집공고문.pdf 신대방삼거리역 골드타워 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인하시기 바랍니"
     },
     {
      "id": 6889,
@@ -65,75 +65,18 @@
   "SH": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-09T19:56+09:00",
-   "lastOkAt": "2026-12-09T19:56+09:00"
+   "checkedAt": "2026-12-10T14:41+09:00",
+   "lastOkAt": "2026-12-10T14:41+09:00"
   },
   "GH": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-09T19:56+09:00",
-   "lastOkAt": "2026-12-09T19:56+09:00"
+   "checkedAt": "2026-12-10T14:41+09:00",
+   "lastOkAt": "2026-12-10T14:41+09:00"
   }
  },
- "count": 18,
+ "count": 17,
  "notices": [
-  {
-   "id": "youthhome-6921",
-   "title": "[민간임대] 고려대역 리스트안암 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "주식회사 브이인마크청년주택위탁관리부동산투자회사",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-12-03",
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6921&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
-  {
-   "id": "youthhome-6927",
-   "title": "[민간임대] 공덕역 e·seo(이서) 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "(주)엠지하우징",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-12-03",
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6927&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
-  {
-   "id": "youthhome-6929",
-   "title": "[민간임대] 미아사거리역 미아 헤리츠타워 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "㈜하월곡동대한제43호위탁관리부동산투자회사",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-12-03",
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6929&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
   {
    "id": "youthhome-6886",
    "title": "[민간임대] 서울역 어반허브 서울스테이션 추가모집공고",
@@ -251,7 +194,7 @@
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21636",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "regionText": "서울특별시 광진구, 은평구, 강서구, 동대문구, 종로구, 강남구, 서대문구, 송파구, 영등포구",
+   "regionText": "서울특별시 영등포구, 종로구, 강남구, 동대문구, 서대문구, 은평구, 광진구, 강서구, 송파구",
    "lhType": "매입임대",
    "youth": true
   },
@@ -274,7 +217,7 @@
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21637",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "regionText": "서울특별시 금천구, 동대문구, 강북구, 성동구, 용산구, 노원구, 영등포구, 광진구, 종로구, 마포구, 중구, 서초구, 강동구, 동작구, 송파구, 관악구, 서대문구, 강남구, 중랑구, 성북구",
+   "regionText": "서울특별시 영등포구, 서초구, 금천구, 강남구, 성동구, 강북구, 종로구, 서대문구, 송파구, 강동구, 중구, 마포구, 광진구, 성북구, 노원구, 용산구, 동대문구, 관악구, 동작구, 중랑구",
    "lhType": "매입임대",
    "youth": true
   },
@@ -298,8 +241,8 @@
    "youth": true
   },
   {
-   "id": "myhome-21648",
-   "panId": "2015122300021172",
+   "id": "myhome-21656",
+   "panId": "2015122300021191",
    "title": "20261207_부천시 행복주택 예비입주자 모집공고",
    "source": "LH·마이홈",
    "agency": "LH",
@@ -314,10 +257,56 @@
    "end": "2026-12-23",
    "winnerDate": "2027-05-14",
    "status": "공고중",
-   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21648&houseSn=2",
-   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21656&houseSn=2",
+   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "regionText": "경기도 부천시 소사구, 부천시 원미구, 부천시 오정구",
    "lhType": "행복주택",
+   "youth": true
+  },
+  {
+   "id": "myhome-21658",
+   "panId": "2015122300021154",
+   "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
+   "source": "LH·마이홈",
+   "agency": "LH",
+   "type": "매입임대",
+   "category": "매입임대",
+   "houseType": "다가구주택",
+   "sido": [
+    "경기"
+   ],
+   "noticeDate": "2026-12-10",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "winnerDate": "2027-03-19",
+   "status": "공고중",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21658",
+   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "regionText": "경기도 남양주시, 김포시, 파주시, 하남시, 동두천시, 구리시",
+   "lhType": "매입임대",
+   "youth": true
+  },
+  {
+   "id": "myhome-21657",
+   "panId": "2015122300021150",
+   "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
+   "source": "LH·마이홈",
+   "agency": "LH",
+   "type": "매입임대",
+   "category": "매입임대",
+   "houseType": "다가구주택",
+   "sido": [
+    "경기"
+   ],
+   "noticeDate": "2026-12-10",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "winnerDate": "2027-03-19",
+   "status": "공고중",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21657",
+   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "regionText": "경기도 구리시",
+   "lhType": "매입임대",
    "youth": true
   },
   {
@@ -330,23 +319,23 @@
    "category": "전세임대",
    "houseType": "아파트",
    "sido": [
+    "경남",
+    "울산",
+    "경북",
+    "전북",
+    "세종",
     "전남",
     "광주",
-    "세종",
-    "전북",
-    "경북",
-    "울산",
-    "경남",
     "대구",
-    "서울",
-    "강원",
-    "부산",
-    "대전",
-    "충남",
-    "제주",
-    "인천",
+    "충북",
     "경기",
-    "충북"
+    "인천",
+    "제주",
+    "충남",
+    "대전",
+    "부산",
+    "강원",
+    "서울"
    ],
    "noticeDate": "2026-02-24",
    "start": "2026-02-24",
@@ -355,7 +344,7 @@
    "status": "일반공고",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19631",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019376&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-   "regionText": "전남광주통합특별시 / 세종특별자치시 / 전북특별자치도 / 경상북도 / 울산광역시 / 경상남도 / 대구광역시 / 서울특별시 / 강원특별자치도 / 부산광역시 / 대전광역시 / 충청남도 / 제주특별자치도 / 인천광역시 / 경기도 / 충청북도",
+   "regionText": "경상남도 / 울산광역시 / 경상북도 / 전북특별자치도 / 세종특별자치시 / 전남광주통합특별시 / 대구광역시 / 충청북도 / 경기도 / 인천광역시 / 제주특별자치도 / 충청남도 / 대전광역시 / 부산광역시 / 강원특별자치도 / 서울특별시",
    "youth": true
   },
   {
