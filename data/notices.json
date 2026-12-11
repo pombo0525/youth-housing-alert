@@ -1,24 +1,24 @@
 {
- "updatedAt": "2026-12-10T14:41+09:00",
+ "updatedAt": "2026-12-11T11:34+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 34,
-   "checkedAt": "2026-12-10T14:41+09:00",
-   "lastOkAt": "2026-12-10T14:41+09:00"
+   "count": 35,
+   "checkedAt": "2026-12-11T11:34+09:00",
+   "lastOkAt": "2026-12-11T11:34+09:00"
   },
   "마이홈": {
    "ok": true,
    "count": 60,
-   "checkedAt": "2026-12-10T14:41+09:00",
-   "lastOkAt": "2026-12-10T14:41+09:00"
+   "checkedAt": "2026-12-11T11:34+09:00",
+   "lastOkAt": "2026-12-11T11:34+09:00"
   },
   "청년안심주택": {
    "ok": true,
-   "count": 7,
-   "checkedAt": "2026-12-10T14:41+09:00",
-   "lastOkAt": "2026-12-10T14:41+09:00",
-   "periodFound": 16,
+   "count": 10,
+   "checkedAt": "2026-12-11T11:34+09:00",
+   "lastOkAt": "2026-12-11T11:34+09:00",
+   "periodFound": 19,
    "periodMissed": [
     {
      "id": 6926,
@@ -65,56 +65,18 @@
   "SH": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-10T14:41+09:00",
-   "lastOkAt": "2026-12-10T14:41+09:00"
+   "checkedAt": "2026-12-11T11:34+09:00",
+   "lastOkAt": "2026-12-11T11:34+09:00"
   },
   "GH": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-10T14:41+09:00",
-   "lastOkAt": "2026-12-10T14:41+09:00"
+   "checkedAt": "2026-12-11T11:34+09:00",
+   "lastOkAt": "2026-12-11T11:34+09:00"
   }
  },
- "count": 17,
+ "count": 20,
  "notices": [
-  {
-   "id": "youthhome-6886",
-   "title": "[민간임대] 서울역 어반허브 서울스테이션 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "(주)에버그린플라자",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-11-26",
-   "start": "2026-12-08",
-   "end": "2026-12-10",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6886&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
-  {
-   "id": "youthhome-6923",
-   "title": "[민간임대] 신독산역 센트레빌 웨스트온 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "(주)성원산업",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-12-03",
-   "start": "2026-12-05",
-   "end": "2026-12-10",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6923&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
   {
    "id": "gh-855",
    "title": "26년 2차 청년 매입임대주택 예비입주자 모집공고",
@@ -153,6 +115,44 @@
    "youth": true
   },
   {
+   "id": "youthhome-6934",
+   "title": "[민간임대] 청량리역 퀸즈W 청량리역 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "(주)우리대성문위탁관리부동산투자회사",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-10",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6934&menuNo=400008",
+   "periodFrom": "상세 페이지",
+   "youth": true
+  },
+  {
+   "id": "youthhome-6935",
+   "title": "[민간임대] 태릉입구역 와이엔타워 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "태운산업개발(주)",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-10",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6935&menuNo=400008",
+   "periodFrom": "상세 페이지",
+   "youth": true
+  },
+  {
    "id": "myhome-21628",
    "panId": "2015122300021145",
    "title": "서울가좌,휘경 행복주택 예비입주자 모집공고(2026.11.30)",
@@ -176,6 +176,44 @@
    "youth": true
   },
   {
+   "id": "youthhome-6932",
+   "title": "[민간임대] 대흥역 리마크빌 마포 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "(주)마스턴제146호위탁관리부동산투자회사",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-10",
+   "start": "2026-12-14",
+   "end": "2026-12-16",
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6932&menuNo=400008",
+   "periodFrom": "상세 페이지",
+   "youth": true
+  },
+  {
+   "id": "youthhome-6933",
+   "title": "[민간임대] 홍대입구역 맹그로브창천 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "(주)맹그로브제1호위탁관리부동산투자회사",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-10",
+   "start": "2026-12-14",
+   "end": "2026-12-16",
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6933&menuNo=400008",
+   "periodFrom": "상세 페이지",
+   "youth": true
+  },
+  {
    "id": "myhome-21636",
    "panId": "2015122300021163",
    "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
@@ -194,7 +232,7 @@
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21636",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "regionText": "서울특별시 영등포구, 종로구, 강남구, 동대문구, 서대문구, 은평구, 광진구, 강서구, 송파구",
+   "regionText": "서울특별시 송파구, 동대문구, 서대문구, 강서구, 광진구, 은평구, 영등포구, 종로구, 강남구",
    "lhType": "매입임대",
    "youth": true
   },
@@ -217,8 +255,27 @@
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21637",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "regionText": "서울특별시 영등포구, 서초구, 금천구, 강남구, 성동구, 강북구, 종로구, 서대문구, 송파구, 강동구, 중구, 마포구, 광진구, 성북구, 노원구, 용산구, 동대문구, 관악구, 동작구, 중랑구",
+   "regionText": "서울특별시 금천구, 강남구, 성동구, 강북구, 종로구, 서대문구, 중랑구, 강동구, 중구, 마포구, 광진구, 성북구, 노원구, 용산구, 동대문구, 관악구, 동작구, 서초구, 영등포구, 송파구",
    "lhType": "매입임대",
+   "youth": true
+  },
+  {
+   "id": "youthhome-6931",
+   "title": "[민간임대] 마장역 한영스테이 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "한상(한석일 외 3명)",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-10",
+   "start": "2026-12-16",
+   "end": "2026-12-17",
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6931&menuNo=400008",
+   "periodFrom": "상세 페이지",
    "youth": true
   },
   {
@@ -282,7 +339,7 @@
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21658",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "regionText": "경기도 남양주시, 김포시, 파주시, 하남시, 동두천시, 구리시",
+   "regionText": "경기도 남양주시, 구리시, 동두천시, 김포시, 하남시, 파주시",
    "lhType": "매입임대",
    "youth": true
   },
