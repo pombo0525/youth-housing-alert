@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-17T18:42+09:00",
+ "updatedAt": "2026-12-18T04:42+09:00",
  "sources": {
   "LH": {
    "ok": true,
    "count": 35,
-   "checkedAt": "2026-12-17T18:42+09:00",
-   "lastOkAt": "2026-12-17T18:42+09:00"
+   "checkedAt": "2026-12-18T04:42+09:00",
+   "lastOkAt": "2026-12-18T04:42+09:00"
   },
   "마이홈": {
    "ok": true,
    "count": 65,
-   "checkedAt": "2026-12-17T18:42+09:00",
-   "lastOkAt": "2026-12-17T18:42+09:00"
+   "checkedAt": "2026-12-18T04:42+09:00",
+   "lastOkAt": "2026-12-18T04:42+09:00"
   },
   "청년안심주택": {
    "ok": true,
-   "count": 12,
-   "checkedAt": "2026-12-17T18:42+09:00",
-   "lastOkAt": "2026-12-17T18:42+09:00",
+   "count": 11,
+   "checkedAt": "2026-12-18T04:42+09:00",
+   "lastOkAt": "2026-12-18T04:42+09:00",
    "periodFound": 21,
    "periodMissed": [
     {
@@ -59,39 +59,20 @@
    ]
   },
   "SH": {
-   "ok": false,
-   "error": "SH 공고 목록 페이지를 하나도 읽지 못했어요",
-   "checkedAt": "2026-12-17T18:42+09:00",
-   "lastOkAt": "2026-12-17T07:37+09:00"
+   "ok": true,
+   "count": 2,
+   "checkedAt": "2026-12-18T04:42+09:00",
+   "lastOkAt": "2026-12-18T04:42+09:00"
   },
   "GH": {
-   "ok": true,
-   "count": 4,
-   "checkedAt": "2026-12-17T18:42+09:00",
+   "ok": false,
+   "error": "GH 공고 목록을 읽지 못했어요",
+   "checkedAt": "2026-12-18T04:42+09:00",
    "lastOkAt": "2026-12-17T18:42+09:00"
   }
  },
- "count": 18,
+ "count": 17,
  "notices": [
-  {
-   "id": "youthhome-6931",
-   "title": "[민간임대] 마장역 한영스테이 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "한상(한석일 외 3명)",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-12-10",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6931&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
   {
    "id": "youthhome-6930",
    "title": "[민간임대] 교대역 도무스서초 최초모집공고",
