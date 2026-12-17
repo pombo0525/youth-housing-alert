@@ -1,25 +1,45 @@
 {
- "updatedAt": "2026-12-17T07:37+09:00",
+ "updatedAt": "2026-12-17T18:42+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 31,
-   "checkedAt": "2026-12-17T07:37+09:00",
-   "lastOkAt": "2026-12-17T07:37+09:00"
+   "count": 35,
+   "checkedAt": "2026-12-17T18:42+09:00",
+   "lastOkAt": "2026-12-17T18:42+09:00"
   },
   "마이홈": {
    "ok": true,
-   "count": 61,
-   "checkedAt": "2026-12-17T07:37+09:00",
-   "lastOkAt": "2026-12-17T07:37+09:00"
+   "count": 65,
+   "checkedAt": "2026-12-17T18:42+09:00",
+   "lastOkAt": "2026-12-17T18:42+09:00"
   },
   "청년안심주택": {
    "ok": true,
-   "count": 2,
-   "checkedAt": "2026-12-17T07:37+09:00",
-   "lastOkAt": "2026-12-17T07:37+09:00",
-   "periodFound": 19,
+   "count": 12,
+   "checkedAt": "2026-12-17T18:42+09:00",
+   "lastOkAt": "2026-12-17T18:42+09:00",
+   "periodFound": 21,
    "periodMissed": [
+    {
+     "id": 6945,
+     "near": "청약신청일 2026-12-21 카테고리 중랑구 첨부파일 민간_261217_상봉역_상봉동양엔파트_청년안심주택 추가모집공고문.pdf 상봉역 상봉동양엔파트 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인하시기 바랍니다."
+    },
+    {
+     "id": 6943,
+     "near": "청약신청일 2026-12-21 카테고리 동작구 첨부파일 민간_261217_노량진역_더써밋타워_청년안심주택 추가모집공고문.pdf 노량진 역 더써밋타워 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인하시기 바랍니다. "
+    },
+    {
+     "id": 6940,
+     "near": "청약신청일 2026-12-21 카테고리 동작구 첨부파일 민간_261217_노량진역_한강더퍼스트타워_청년안심주택 추가모집공고문.pdf 노량진역 한강더퍼스트타워 청년안심주택 입주자 추모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인하시기 바랍"
+    },
+    {
+     "id": 6939,
+     "near": "청약신청일 2026-12-21 카테고리 광진구 첨부파일 민간_261217_강변역_비바힐스강변_청년안심주택 추가모집공고문.pdf 강변역 비바힐스강변 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인하시기 바랍니다. ["
+    },
+    {
+     "id": 6936,
+     "near": "청약신청일 2026-12-21 카테고리 은평구 첨부파일 민간_261217_연신내역_더스튜디오163_청년안심주택 추가모집공고문.pdf 연신내역 THE STUDIO 163 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확"
+    },
     {
      "id": 6926,
      "near": "청약신청일 2026-12-07 카테고리 성북구 첨부파일 민간_261203_종암경찰서역_라온프라이빗종암_청년안심주택 추가모집공고문.pdf 종암경찰서역 라온프라이빗 종암 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인"
@@ -35,35 +55,23 @@
     {
      "id": 6889,
      "near": "청약신청일 2026-11-30 카테고리 동대문구 첨부파일 민간_261126_회기역_하트리움_청년안심주택 추가모집공고문.pdf 회기역 하트리움 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인하시기 바랍니다. [단지개"
-    },
-    {
-     "id": 6884,
-     "near": "청약신청일 2026-11-30 카테고리 은평구 첨부파일 민간_261126_연신내역_루미노816_청년안심주택 추가모집공고문.pdf 연신내역 루미노816 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인하시기 바랍니다."
-    },
-    {
-     "id": 6882,
-     "near": "청약신청일 2026-11-30 카테고리 은평구 첨부파일 민간_261126_연신내역_더스튜디오163_청년안심주택 추가모집공고문.pdf 연신내역 THE STUDIO 163 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확"
-    },
-    {
-     "id": 6881,
-     "near": "청약신청일 2026-11-30 카테고리 동작구 첨부파일 민간_261126_신대방삼거리역_골드타워_청년안심주택 추가모집공고문.pdf 신대방삼거리역 골드타워 청년안심주택 입주자 추가모집공고문(공공지원민간임대)을 붙임과 같이 게시합니다. 자세한 내용은 첨부파일의 모집공고문을 확인하시기 바랍니"
     }
    ]
   },
   "SH": {
-   "ok": true,
-   "count": 2,
-   "checkedAt": "2026-12-17T07:37+09:00",
+   "ok": false,
+   "error": "SH 공고 목록 페이지를 하나도 읽지 못했어요",
+   "checkedAt": "2026-12-17T18:42+09:00",
    "lastOkAt": "2026-12-17T07:37+09:00"
   },
   "GH": {
-   "ok": false,
-   "error": "GH 공고 목록을 읽지 못했어요",
-   "checkedAt": "2026-12-17T07:37+09:00",
-   "lastOkAt": "2026-12-16T18:29+09:00"
+   "ok": true,
+   "count": 4,
+   "checkedAt": "2026-12-17T18:42+09:00",
+   "lastOkAt": "2026-12-17T18:42+09:00"
   }
  },
- "count": 8,
+ "count": 18,
  "notices": [
   {
    "id": "youthhome-6931",
@@ -100,6 +108,82 @@
    "end": "2026-12-20",
    "status": "",
    "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6930&menuNo=400008",
+   "periodFrom": "상세 페이지",
+   "youth": true
+  },
+  {
+   "id": "youthhome-6938",
+   "title": "[민간임대] 아차산역 백악관타워 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "(주)더블유앤홀딩스",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-17",
+   "start": "2026-12-18",
+   "end": "2026-12-21",
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6938&menuNo=400008",
+   "periodFrom": "상세 페이지",
+   "youth": true
+  },
+  {
+   "id": "youthhome-6937",
+   "title": "[민간임대] 왕십리역 라봄성동 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "인트러스제1호전문투자형사모부동산투자(유)",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-17",
+   "start": "2026-12-18",
+   "end": "2026-12-21",
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6937&menuNo=400008",
+   "periodFrom": "상세 페이지",
+   "youth": true
+  },
+  {
+   "id": "youthhome-6944",
+   "title": "[민간임대] 숭곡초교역(예정) 성북펠릭스 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "꿈꾸는 이상(주)",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-17",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6944&menuNo=400008",
+   "periodFrom": "상세 페이지",
+   "youth": true
+  },
+  {
+   "id": "youthhome-6942",
+   "title": "[민간임대] 연신내역 루체스테이션 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "(주)위드웰에셋",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-17",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6942&menuNo=400008",
    "periodFrom": "상세 페이지",
    "youth": true
   },
@@ -173,6 +257,25 @@
    "youth": true
   },
   {
+   "id": "youthhome-6941",
+   "title": "[민간임대] 미아사거리역 미아 헤리츠타워 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "㈜하월곡동대한제43호위탁관리부동산투자회사",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-17",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6941&menuNo=400008",
+   "periodFrom": "상세 페이지",
+   "youth": true
+  },
+  {
    "id": "myhome-19631",
    "panId": "2015122300019376",
    "title": "2026년 청년 전세임대 1순위 입주자 수시모집",
@@ -182,23 +285,23 @@
    "category": "전세임대",
    "houseType": "아파트",
    "sido": [
-    "경북",
-    "전북",
     "세종",
-    "전남",
-    "광주",
-    "대구",
+    "전북",
+    "경북",
     "울산",
     "경남",
-    "충북",
-    "경기",
-    "인천",
-    "제주",
-    "충남",
-    "대전",
-    "부산",
+    "전남",
+    "광주",
+    "서울",
     "강원",
-    "서울"
+    "부산",
+    "대전",
+    "충남",
+    "제주",
+    "인천",
+    "경기",
+    "충북",
+    "대구"
    ],
    "noticeDate": "2026-02-24",
    "start": "2026-02-24",
@@ -207,7 +310,7 @@
    "status": "일반공고",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19631",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019376&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-   "regionText": "경상북도 / 전북특별자치도 / 세종특별자치시 / 전남광주통합특별시 / 대구광역시 / 울산광역시 / 경상남도 / 충청북도 / 경기도 / 인천광역시 / 제주특별자치도 / 충청남도 / 대전광역시 / 부산광역시 / 강원특별자치도 / 서울특별시",
+   "regionText": "세종특별자치시 / 전북특별자치도 / 경상북도 / 울산광역시 / 경상남도 / 전남광주통합특별시 / 서울특별시 / 강원특별자치도 / 부산광역시 / 대전광역시 / 충청남도 / 제주특별자치도 / 인천광역시 / 경기도 / 충청북도 / 대구광역시",
    "youth": true
   },
   {
@@ -230,6 +333,101 @@
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21629&houseSn=1",
    "agencyUrl": "https://auchome.auc.or.kr",
    "regionText": "경기도 안양시 동안구",
+   "youth": true
+  },
+  {
+   "id": "youthhome-6939",
+   "title": "[민간임대] 강변역 비바힐스강변 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "정지량 외 6명",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-17",
+   "start": "2026-12-21",
+   "end": null,
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6939&menuNo=400008",
+   "periodFrom": "시작일만",
+   "youth": true
+  },
+  {
+   "id": "youthhome-6943",
+   "title": "[민간임대] 노량진역 더써밋타워 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "코레이트노량진역청년주택 유한회사",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-17",
+   "start": "2026-12-21",
+   "end": null,
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6943&menuNo=400008",
+   "periodFrom": "시작일만",
+   "youth": true
+  },
+  {
+   "id": "youthhome-6940",
+   "title": "[민간임대] 노량진역 한강더퍼스트타워 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "주식회사 문배",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-17",
+   "start": "2026-12-21",
+   "end": null,
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6940&menuNo=400008",
+   "periodFrom": "시작일만",
+   "youth": true
+  },
+  {
+   "id": "youthhome-6945",
+   "title": "[민간임대] 상봉역 상봉동양엔파트 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "김대용",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-17",
+   "start": "2026-12-21",
+   "end": null,
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6945&menuNo=400008",
+   "periodFrom": "시작일만",
+   "youth": true
+  },
+  {
+   "id": "youthhome-6936",
+   "title": "[민간임대] 연신내역 더스튜디오163 추가모집공고",
+   "source": "청년안심주택",
+   "agency": "유한회사 자산하우징",
+   "type": "청년안심주택 민간 추가",
+   "category": "청년안심주택(서울)",
+   "regionText": "서울특별시",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-17",
+   "start": "2026-12-21",
+   "end": null,
+   "status": "",
+   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6936&menuNo=400008",
+   "periodFrom": "시작일만",
    "youth": true
   },
   {
