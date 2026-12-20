@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-20T08:51+09:00",
+ "updatedAt": "2026-12-20T18:17+09:00",
  "sources": {
   "LH": {
-   "ok": true,
-   "count": 37,
-   "checkedAt": "2026-12-20T08:51+09:00",
+   "ok": false,
+   "error": "접속 실패: <urlopen error timed out>",
+   "checkedAt": "2026-12-20T18:17+09:00",
    "lastOkAt": "2026-12-20T08:51+09:00"
   },
   "마이홈": {
-   "ok": true,
-   "count": 67,
-   "checkedAt": "2026-12-20T08:51+09:00",
+   "ok": false,
+   "error": "접속 실패: <urlopen error timed out>",
+   "checkedAt": "2026-12-20T18:17+09:00",
    "lastOkAt": "2026-12-20T08:51+09:00"
   },
   "청년안심주택": {
    "ok": true,
    "count": 11,
-   "checkedAt": "2026-12-20T08:51+09:00",
-   "lastOkAt": "2026-12-20T08:51+09:00",
+   "checkedAt": "2026-12-20T18:17+09:00",
+   "lastOkAt": "2026-12-20T18:17+09:00",
    "periodFound": 21,
    "periodMissed": [
     {
@@ -61,14 +61,14 @@
   "SH": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-20T08:51+09:00",
-   "lastOkAt": "2026-12-20T08:51+09:00"
+   "checkedAt": "2026-12-20T18:17+09:00",
+   "lastOkAt": "2026-12-20T18:17+09:00"
   },
   "GH": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-20T08:51+09:00",
-   "lastOkAt": "2026-12-20T08:51+09:00"
+   "checkedAt": "2026-12-20T18:17+09:00",
+   "lastOkAt": "2026-12-20T18:17+09:00"
   }
  },
  "count": 17,
@@ -186,7 +186,7 @@
    "winnerDate": "2027-05-14",
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21656&houseSn=2",
-   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agencyUrl": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21656&houseSn=2",
    "regionText": "경기도 부천시 소사구, 부천시 원미구, 부천시 오정구",
    "lhType": "행복주택",
    "youth": true
@@ -209,7 +209,7 @@
    "winnerDate": "2027-03-19",
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21658",
-   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agencyUrl": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21658",
    "regionText": "경기도 하남시, 구리시, 남양주시, 동두천시, 파주시, 김포시",
    "lhType": "매입임대",
    "youth": true
@@ -232,7 +232,7 @@
    "winnerDate": "2027-03-19",
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21657",
-   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agencyUrl": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21657",
    "regionText": "경기도 구리시",
    "lhType": "매입임대",
    "youth": true
