@@ -1,24 +1,24 @@
 {
- "updatedAt": "2026-12-22T19:05+09:00",
+ "updatedAt": "2026-12-23T05:49+09:00",
  "sources": {
   "LH": {
    "ok": true,
    "count": 36,
-   "checkedAt": "2026-12-22T19:05+09:00",
-   "lastOkAt": "2026-12-22T19:05+09:00"
+   "checkedAt": "2026-12-23T05:49+09:00",
+   "lastOkAt": "2026-12-23T05:49+09:00"
   },
   "마이홈": {
    "ok": true,
-   "count": 71,
-   "checkedAt": "2026-12-22T19:05+09:00",
-   "lastOkAt": "2026-12-22T19:05+09:00"
+   "count": 67,
+   "checkedAt": "2026-12-23T05:49+09:00",
+   "lastOkAt": "2026-12-23T05:49+09:00"
   },
   "청년안심주택": {
    "ok": true,
-   "count": 8,
-   "checkedAt": "2026-12-22T19:05+09:00",
-   "lastOkAt": "2026-12-22T19:05+09:00",
-   "periodFound": 21,
+   "count": 6,
+   "checkedAt": "2026-12-23T05:49+09:00",
+   "lastOkAt": "2026-12-23T05:49+09:00",
+   "periodFound": 20,
    "periodMissed": [
     {
      "id": 6945,
@@ -57,56 +57,18 @@
   "SH": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-22T19:05+09:00",
-   "lastOkAt": "2026-12-22T19:05+09:00"
+   "checkedAt": "2026-12-23T05:49+09:00",
+   "lastOkAt": "2026-12-23T05:49+09:00"
   },
   "GH": {
-   "ok": true,
-   "count": 0,
-   "checkedAt": "2026-12-22T19:05+09:00",
+   "ok": false,
+   "error": "GH 공고 목록을 읽지 못했어요",
+   "checkedAt": "2026-12-23T05:49+09:00",
    "lastOkAt": "2026-12-22T19:05+09:00"
   }
  },
- "count": 15,
+ "count": 13,
  "notices": [
-  {
-   "id": "youthhome-6944",
-   "title": "[민간임대] 숭곡초교역(예정) 성북펠릭스 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "꿈꾸는 이상(주)",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-12-17",
-   "start": "2026-12-21",
-   "end": "2026-12-22",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6944&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
-  {
-   "id": "youthhome-6942",
-   "title": "[민간임대] 연신내역 루체스테이션 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "(주)위드웰에셋",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-12-17",
-   "start": "2026-12-21",
-   "end": "2026-12-22",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6942&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
   {
    "id": "myhome-21656",
    "panId": "2015122300021191",
@@ -149,7 +111,7 @@
    "status": "접수중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21658",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "regionText": "경기도 남양주시, 하남시, 구리시, 동두천시, 파주시, 김포시",
+   "regionText": "경기도 파주시, 동두천시, 김포시, 하남시, 구리시, 남양주시",
    "lhType": "매입임대",
    "youth": true
   },
@@ -206,22 +168,22 @@
    "houseType": "아파트",
    "sido": [
     "울산",
+    "경남",
     "경북",
+    "서울",
+    "강원",
+    "부산",
+    "대전",
+    "충남",
+    "제주",
+    "인천",
     "전북",
     "세종",
     "전남",
     "광주",
     "대구",
     "충북",
-    "경기",
-    "인천",
-    "제주",
-    "충남",
-    "대전",
-    "부산",
-    "강원",
-    "서울",
-    "경남"
+    "경기"
    ],
    "noticeDate": "2026-02-24",
    "start": "2026-02-24",
@@ -230,7 +192,7 @@
    "status": "일반공고",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19631",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019376&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-   "regionText": "울산광역시 / 경상북도 / 전북특별자치도 / 세종특별자치시 / 전남광주통합특별시 / 대구광역시 / 충청북도 / 경기도 / 인천광역시 / 제주특별자치도 / 충청남도 / 대전광역시 / 부산광역시 / 강원특별자치도 / 서울특별시 / 경상남도",
+   "regionText": "울산광역시 / 경상남도 / 경상북도 / 서울특별시 / 강원특별자치도 / 부산광역시 / 대전광역시 / 충청남도 / 제주특별자치도 / 인천광역시 / 전북특별자치도 / 세종특별자치시 / 전남광주통합특별시 / 대구광역시 / 충청북도 / 경기도",
    "youth": true
   },
   {
