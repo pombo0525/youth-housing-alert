@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-22T07:36+09:00",
+ "updatedAt": "2026-12-22T19:05+09:00",
  "sources": {
   "LH": {
-   "ok": false,
-   "error": "접속 실패: <urlopen error timed out>",
-   "checkedAt": "2026-12-22T07:36+09:00",
-   "lastOkAt": "2026-12-21T19:27+09:00"
+   "ok": true,
+   "count": 36,
+   "checkedAt": "2026-12-22T19:05+09:00",
+   "lastOkAt": "2026-12-22T19:05+09:00"
   },
   "마이홈": {
-   "ok": false,
-   "error": "접속 실패: <urlopen error timed out>",
-   "checkedAt": "2026-12-22T07:36+09:00",
-   "lastOkAt": "2026-12-21T19:27+09:00"
+   "ok": true,
+   "count": 71,
+   "checkedAt": "2026-12-22T19:05+09:00",
+   "lastOkAt": "2026-12-22T19:05+09:00"
   },
   "청년안심주택": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-22T07:36+09:00",
-   "lastOkAt": "2026-12-22T07:36+09:00",
+   "checkedAt": "2026-12-22T19:05+09:00",
+   "lastOkAt": "2026-12-22T19:05+09:00",
    "periodFound": 21,
    "periodMissed": [
     {
@@ -57,17 +57,17 @@
   "SH": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-22T07:36+09:00",
-   "lastOkAt": "2026-12-22T07:36+09:00"
+   "checkedAt": "2026-12-22T19:05+09:00",
+   "lastOkAt": "2026-12-22T19:05+09:00"
   },
   "GH": {
    "ok": true,
    "count": 0,
-   "checkedAt": "2026-12-22T07:36+09:00",
-   "lastOkAt": "2026-12-22T07:36+09:00"
+   "checkedAt": "2026-12-22T19:05+09:00",
+   "lastOkAt": "2026-12-22T19:05+09:00"
   }
  },
- "count": 14,
+ "count": 15,
  "notices": [
   {
    "id": "youthhome-6944",
@@ -125,7 +125,7 @@
    "winnerDate": "2027-05-14",
    "status": "접수중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21656&houseSn=2",
-   "agencyUrl": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21656&houseSn=2",
+   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "regionText": "경기도 부천시 소사구, 부천시 원미구, 부천시 오정구",
    "lhType": "행복주택",
    "youth": true
@@ -148,8 +148,8 @@
    "winnerDate": "2027-03-19",
    "status": "접수중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21658",
-   "agencyUrl": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21658",
-   "regionText": "경기도 남양주시, 하남시, 구리시, 동두천시, 김포시, 파주시",
+   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "regionText": "경기도 남양주시, 하남시, 구리시, 동두천시, 파주시, 김포시",
    "lhType": "매입임대",
    "youth": true
   },
@@ -171,7 +171,7 @@
    "winnerDate": "2027-03-19",
    "status": "접수중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21657",
-   "agencyUrl": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21657",
+   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "regionText": "경기도 구리시",
    "lhType": "매입임대",
    "youth": true
@@ -205,9 +205,6 @@
    "category": "전세임대",
    "houseType": "아파트",
    "sido": [
-    "경남",
-    "서울",
-    "강원",
     "울산",
     "경북",
     "전북",
@@ -221,7 +218,10 @@
     "제주",
     "충남",
     "대전",
-    "부산"
+    "부산",
+    "강원",
+    "서울",
+    "경남"
    ],
    "noticeDate": "2026-02-24",
    "start": "2026-02-24",
@@ -230,7 +230,30 @@
    "status": "일반공고",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19631",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019376&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-   "regionText": "경상남도 / 서울특별시 / 강원특별자치도 / 울산광역시 / 경상북도 / 전북특별자치도 / 세종특별자치시 / 전남광주통합특별시 / 대구광역시 / 충청북도 / 경기도 / 인천광역시 / 제주특별자치도 / 충청남도 / 대전광역시 / 부산광역시",
+   "regionText": "울산광역시 / 경상북도 / 전북특별자치도 / 세종특별자치시 / 전남광주통합특별시 / 대구광역시 / 충청북도 / 경기도 / 인천광역시 / 제주특별자치도 / 충청남도 / 대전광역시 / 부산광역시 / 강원특별자치도 / 서울특별시 / 경상남도",
+   "youth": true
+  },
+  {
+   "id": "myhome-21693",
+   "panId": "2015122300021142",
+   "title": "서울공릉, 서울양원S1BL 행복주택 예비입주자 모집공고",
+   "source": "LH·마이홈",
+   "agency": "LH",
+   "type": "행복주택",
+   "category": "행복주택",
+   "houseType": "아파트",
+   "sido": [
+    "서울"
+   ],
+   "noticeDate": "2026-12-22",
+   "start": "2027-01-04",
+   "end": "2027-01-06",
+   "winnerDate": "2027-05-27",
+   "status": "공고중",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21693&houseSn=1",
+   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021142&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "regionText": "서울특별시 노원구, 중랑구",
+   "lhType": "행복주택",
    "youth": true
   },
   {
