@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-23T10:20+09:00",
+ "updatedAt": "2026-12-23T18:53+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 38,
-   "checkedAt": "2026-12-23T10:20+09:00",
-   "lastOkAt": "2026-12-23T10:20+09:00"
+   "count": 32,
+   "checkedAt": "2026-12-23T18:53+09:00",
+   "lastOkAt": "2026-12-23T18:53+09:00"
   },
   "마이홈": {
    "ok": true,
-   "count": 67,
-   "checkedAt": "2026-12-23T10:20+09:00",
-   "lastOkAt": "2026-12-23T10:20+09:00"
+   "count": 73,
+   "checkedAt": "2026-12-23T18:53+09:00",
+   "lastOkAt": "2026-12-23T18:53+09:00"
   },
   "청년안심주택": {
    "ok": true,
    "count": 6,
-   "checkedAt": "2026-12-23T10:20+09:00",
-   "lastOkAt": "2026-12-23T10:20+09:00",
+   "checkedAt": "2026-12-23T18:53+09:00",
+   "lastOkAt": "2026-12-23T18:53+09:00",
    "periodFound": 20,
    "periodMissed": [
     {
@@ -57,23 +57,23 @@
   "SH": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-23T10:20+09:00",
-   "lastOkAt": "2026-12-23T10:20+09:00"
+   "checkedAt": "2026-12-23T18:53+09:00",
+   "lastOkAt": "2026-12-23T18:53+09:00"
   },
   "GH": {
    "ok": false,
    "error": "GH 공고 목록을 읽지 못했어요",
-   "checkedAt": "2026-12-23T10:20+09:00",
+   "checkedAt": "2026-12-23T18:53+09:00",
    "lastOkAt": "2026-12-22T19:05+09:00"
   }
  },
- "count": 13,
+ "count": 14,
  "notices": [
   {
    "id": "myhome-21656",
    "panId": "2015122300021191",
    "title": "20261207_부천시 행복주택 예비입주자 모집공고",
-   "source": "LH·마이홈",
+   "source": "마이홈",
    "agency": "LH",
    "type": "행복주택",
    "category": "행복주택",
@@ -85,18 +85,17 @@
    "start": "2026-12-21",
    "end": "2026-12-23",
    "winnerDate": "2027-05-14",
-   "status": "접수중",
+   "status": "정정공고",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21656&houseSn=2",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "regionText": "경기도 부천시 소사구, 부천시 원미구, 부천시 오정구",
-   "lhType": "행복주택",
    "youth": true
   },
   {
    "id": "myhome-21658",
    "panId": "2015122300021154",
    "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
-   "source": "LH·마이홈",
+   "source": "마이홈",
    "agency": "LH",
    "type": "매입임대",
    "category": "매입임대",
@@ -108,18 +107,17 @@
    "start": "2026-12-21",
    "end": "2026-12-23",
    "winnerDate": "2027-03-19",
-   "status": "접수중",
+   "status": "일반공고",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21658",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "regionText": "경기도 파주시, 동두천시, 김포시, 하남시, 구리시, 남양주시",
-   "lhType": "매입임대",
+   "regionText": "경기도 김포시, 파주시, 동두천시, 하남시, 구리시, 남양주시",
    "youth": true
   },
   {
    "id": "myhome-21657",
    "panId": "2015122300021150",
    "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
-   "source": "LH·마이홈",
+   "source": "마이홈",
    "agency": "LH",
    "type": "매입임대",
    "category": "매입임대",
@@ -131,11 +129,10 @@
    "start": "2026-12-21",
    "end": "2026-12-23",
    "winnerDate": "2027-03-19",
-   "status": "접수중",
+   "status": "일반공고",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21657",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "regionText": "경기도 구리시",
-   "lhType": "매입임대",
    "youth": true
   },
   {
@@ -167,23 +164,23 @@
    "category": "전세임대",
    "houseType": "아파트",
    "sido": [
-    "울산",
-    "경남",
     "경북",
-    "서울",
-    "강원",
+    "전북",
+    "세종",
     "부산",
-    "대전",
     "충남",
     "제주",
     "인천",
-    "전북",
-    "세종",
+    "경기",
+    "충북",
+    "대구",
     "전남",
     "광주",
-    "대구",
-    "충북",
-    "경기"
+    "울산",
+    "경남",
+    "대전",
+    "강원",
+    "서울"
    ],
    "noticeDate": "2026-02-24",
    "start": "2026-02-24",
@@ -192,7 +189,29 @@
    "status": "일반공고",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19631",
    "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019376&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-   "regionText": "울산광역시 / 경상남도 / 경상북도 / 서울특별시 / 강원특별자치도 / 부산광역시 / 대전광역시 / 충청남도 / 제주특별자치도 / 인천광역시 / 전북특별자치도 / 세종특별자치시 / 전남광주통합특별시 / 대구광역시 / 충청북도 / 경기도",
+   "regionText": "경상북도 / 전북특별자치도 / 세종특별자치시 / 부산광역시 / 충청남도 / 제주특별자치도 / 인천광역시 / 경기도 / 충청북도 / 대구광역시 / 전남광주통합특별시 / 울산광역시 / 경상남도 / 대전광역시 / 강원특별자치도 / 서울특별시",
+   "youth": true
+  },
+  {
+   "id": "myhome-21700",
+   "panId": null,
+   "title": "광명소하 행복주택(일자리연계형 지원주택) 입주자 추가모집",
+   "source": "마이홈",
+   "agency": "광명도시공사",
+   "type": "행복주택",
+   "category": "행복주택",
+   "houseType": "아파트",
+   "sido": [
+    "경기"
+   ],
+   "noticeDate": "2026-12-23",
+   "start": "2027-01-04",
+   "end": "2027-01-06",
+   "winnerDate": "2027-04-02",
+   "status": "일반공고",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21700&houseSn=1",
+   "agencyUrl": "https://house.gmuc.co.kr/?menu=notice",
+   "regionText": "경기도 광명시",
    "youth": true
   },
   {
