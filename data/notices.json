@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-29T19:52+09:00",
+ "updatedAt": "2026-12-30T06:49+09:00",
  "sources": {
   "LH": {
-   "ok": true,
-   "count": 36,
-   "checkedAt": "2026-12-29T19:52+09:00",
+   "ok": false,
+   "error": "접속 실패: <urlopen error timed out>",
+   "checkedAt": "2026-12-30T06:49+09:00",
    "lastOkAt": "2026-12-29T19:52+09:00"
   },
   "마이홈": {
-   "ok": true,
-   "count": 68,
-   "checkedAt": "2026-12-29T19:52+09:00",
+   "ok": false,
+   "error": "접속 실패: <urlopen error timed out>",
+   "checkedAt": "2026-12-30T06:49+09:00",
    "lastOkAt": "2026-12-29T19:52+09:00"
   },
   "청년안심주택": {
    "ok": true,
-   "count": 9,
-   "checkedAt": "2026-12-29T19:52+09:00",
-   "lastOkAt": "2026-12-29T19:52+09:00",
+   "count": 6,
+   "checkedAt": "2026-12-30T06:49+09:00",
+   "lastOkAt": "2026-12-30T06:49+09:00",
    "periodFound": 18,
    "periodMissed": [
     {
@@ -53,75 +53,18 @@
   "SH": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-29T19:52+09:00",
-   "lastOkAt": "2026-12-29T19:52+09:00"
+   "checkedAt": "2026-12-30T06:49+09:00",
+   "lastOkAt": "2026-12-30T06:49+09:00"
   },
   "GH": {
-   "ok": true,
-   "count": 0,
-   "checkedAt": "2026-12-29T19:52+09:00",
+   "ok": false,
+   "error": "GH 공고 목록을 읽지 못했어요",
+   "checkedAt": "2026-12-30T06:49+09:00",
    "lastOkAt": "2026-12-29T19:52+09:00"
   }
  },
- "count": 14,
+ "count": 11,
  "notices": [
-  {
-   "id": "youthhome-6951",
-   "title": "[민간임대] 가좌역 스타타워 입주자 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "최병덕 외 10인(가자자산)",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-12-24",
-   "start": "2026-12-28",
-   "end": "2026-12-29",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6951&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
-  {
-   "id": "youthhome-6954",
-   "title": "[민간임대] 상봉역 상봉생활 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "(주)상봉대한제42호위탁관리부동산투자회사",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-12-24",
-   "start": "2026-12-28",
-   "end": "2026-12-29",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6954&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
-  {
-   "id": "youthhome-6948",
-   "title": "[민간임대] 장한평역 유니트125(UNIT125) 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "김수미",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-12-24",
-   "start": "2026-12-28",
-   "end": "2026-12-29",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6948&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
   {
    "id": "youthhome-6947",
    "title": "[민간임대] 천호역 천호한강청년주택 추가모집공고",
@@ -238,7 +181,7 @@
    "winnerDate": "2027-05-27",
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21693&houseSn=1",
-   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021142&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agencyUrl": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21693&houseSn=1",
    "regionText": "서울특별시 노원구, 중랑구",
    "lhType": "행복주택",
    "youth": true
