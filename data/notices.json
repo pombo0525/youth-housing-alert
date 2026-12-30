@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-30T19:39+09:00",
+ "updatedAt": "2026-12-31T08:43+09:00",
  "sources": {
   "LH": {
-   "ok": true,
-   "count": 45,
-   "checkedAt": "2026-12-30T19:39+09:00",
+   "ok": false,
+   "error": "접속 실패: <urlopen error timed out>",
+   "checkedAt": "2026-12-31T08:43+09:00",
    "lastOkAt": "2026-12-30T19:39+09:00"
   },
   "마이홈": {
-   "ok": true,
-   "count": 78,
-   "checkedAt": "2026-12-30T19:39+09:00",
+   "ok": false,
+   "error": "접속 실패: <urlopen error timed out>",
+   "checkedAt": "2026-12-31T08:43+09:00",
    "lastOkAt": "2026-12-30T19:39+09:00"
   },
   "청년안심주택": {
    "ok": true,
-   "count": 6,
-   "checkedAt": "2026-12-30T19:39+09:00",
-   "lastOkAt": "2026-12-30T19:39+09:00",
+   "count": 4,
+   "checkedAt": "2026-12-31T08:43+09:00",
+   "lastOkAt": "2026-12-31T08:43+09:00",
    "periodFound": 18,
    "periodMissed": [
     {
@@ -53,56 +53,18 @@
   "SH": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-30T19:39+09:00",
-   "lastOkAt": "2026-12-30T19:39+09:00"
+   "checkedAt": "2026-12-31T08:43+09:00",
+   "lastOkAt": "2026-12-31T08:43+09:00"
   },
   "GH": {
-   "ok": true,
-   "count": 0,
-   "checkedAt": "2026-12-30T19:39+09:00",
+   "ok": false,
+   "error": "GH 공고 목록을 읽지 못했어요",
+   "checkedAt": "2026-12-31T08:43+09:00",
    "lastOkAt": "2026-12-30T19:39+09:00"
   }
  },
- "count": 13,
+ "count": 11,
  "notices": [
-  {
-   "id": "youthhome-6947",
-   "title": "[민간임대] 천호역 천호한강청년주택 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "㈜알이비에셋",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-12-24",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6947&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
-  {
-   "id": "youthhome-6953",
-   "title": "[민간임대] 화랑대역 에이트플레이스 추가모집공고",
-   "source": "청년안심주택",
-   "agency": "㈜대한묵동위탁관리부동산투자회사",
-   "type": "청년안심주택 민간 추가",
-   "category": "청년안심주택(서울)",
-   "regionText": "서울특별시",
-   "sido": [
-    "서울"
-   ],
-   "noticeDate": "2026-12-24",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "status": "",
-   "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6953&menuNo=400008",
-   "periodFrom": "상세 페이지",
-   "youth": true
-  },
   {
    "id": "myhome-19631",
    "panId": "2015122300019376",
@@ -181,7 +143,7 @@
    "winnerDate": "2027-05-27",
    "status": "공고중",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21693&houseSn=1",
-   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021142&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agencyUrl": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21693&houseSn=1",
    "regionText": "서울특별시 노원구, 중랑구",
    "lhType": "행복주택",
    "youth": true
