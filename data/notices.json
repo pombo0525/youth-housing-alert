@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-31T19:45+09:00",
+ "updatedAt": "2027-01-01T06:22+09:00",
  "sources": {
   "LH": {
    "ok": true,
-   "count": 46,
-   "checkedAt": "2026-12-31T19:45+09:00",
-   "lastOkAt": "2026-12-31T19:45+09:00"
+   "count": 47,
+   "checkedAt": "2027-01-01T06:22+09:00",
+   "lastOkAt": "2027-01-01T06:22+09:00"
   },
   "마이홈": {
    "ok": true,
-   "count": 71,
-   "checkedAt": "2026-12-31T19:45+09:00",
-   "lastOkAt": "2026-12-31T19:45+09:00"
+   "count": 58,
+   "checkedAt": "2027-01-01T06:22+09:00",
+   "lastOkAt": "2027-01-01T06:22+09:00"
   },
   "청년안심주택": {
    "ok": true,
    "count": 13,
-   "checkedAt": "2026-12-31T19:45+09:00",
-   "lastOkAt": "2026-12-31T19:45+09:00",
+   "checkedAt": "2027-01-01T06:22+09:00",
+   "lastOkAt": "2027-01-01T06:22+09:00",
    "periodFound": 22,
    "periodMissed": [
     {
@@ -57,56 +57,18 @@
   "SH": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-31T19:45+09:00",
-   "lastOkAt": "2026-12-31T19:45+09:00"
+   "checkedAt": "2027-01-01T06:22+09:00",
+   "lastOkAt": "2027-01-01T06:22+09:00"
   },
   "GH": {
-   "ok": false,
-   "error": "GH 공고 목록을 읽지 못했어요",
-   "checkedAt": "2026-12-31T19:45+09:00",
-   "lastOkAt": "2026-12-30T19:39+09:00"
+   "ok": true,
+   "count": 1,
+   "checkedAt": "2027-01-01T06:22+09:00",
+   "lastOkAt": "2027-01-01T06:22+09:00"
   }
  },
- "count": 20,
+ "count": 19,
  "notices": [
-  {
-   "id": "myhome-19631",
-   "panId": "2015122300019376",
-   "title": "2026년 청년 전세임대 1순위 입주자 수시모집",
-   "source": "마이홈",
-   "agency": "LH",
-   "type": "전세임대",
-   "category": "전세임대",
-   "houseType": "아파트",
-   "sido": [
-    "대구",
-    "충북",
-    "경기",
-    "인천",
-    "제주",
-    "충남",
-    "대전",
-    "부산",
-    "전남",
-    "광주",
-    "세종",
-    "전북",
-    "경북",
-    "울산",
-    "경남",
-    "강원",
-    "서울"
-   ],
-   "noticeDate": "2026-02-24",
-   "start": "2026-02-24",
-   "end": "2026-12-31",
-   "winnerDate": "2027-01-31",
-   "status": "일반공고",
-   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19631",
-   "agencyUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019376&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=17&mi=1026",
-   "regionText": "대구광역시 / 충청북도 / 경기도 / 인천광역시 / 제주특별자치도 / 충청남도 / 대전광역시 / 부산광역시 / 전남광주통합특별시 / 세종특별자치시 / 전북특별자치도 / 경상북도 / 울산광역시 / 경상남도 / 강원특별자치도 / 서울특별시",
-   "youth": true
-  },
   {
    "id": "youthhome-6955",
    "title": "[민간임대] 화곡역 포르투나블루 추가모집공고",
